@@ -1,0 +1,29 @@
+{
+  "appointments": {
+    "generated": 40000,
+    "reference": 40000,
+    "projected_multiset_match": true,
+    "excluded_from_comparison": [
+      "patient_id"
+    ],
+    "date_normalisation": "YYYY-MM"
+  },
+  "complaints": {
+    "generated": 2000,
+    "reference": 2000,
+    "projected_multiset_match": true,
+    "excluded_from_comparison": [
+      "patient_id"
+    ],
+    "date_normalisation": "YYYY-MM"
+  },
+  "feedback": {
+    "generated": 5000,
+    "reference": 5000,
+    "projected_multiset_match": true,
+    "excluded_from_comparison": [
+      "patient_id"
+    ],
+    "date_normalisation": "YYYY-MM"
+  }
+}

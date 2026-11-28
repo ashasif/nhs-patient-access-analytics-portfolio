@@ -1,0 +1,361 @@
+reporting_month,department,rating,responses
+2025-01-01,Cardiology,1,15
+2025-01-01,Cardiology,2,10
+2025-01-01,Cardiology,3,16
+2025-01-01,Cardiology,4,14
+2025-01-01,Cardiology,5,6
+2025-01-01,General Medicine,1,9
+2025-01-01,General Medicine,2,14
+2025-01-01,General Medicine,3,13
+2025-01-01,General Medicine,4,11
+2025-01-01,General Medicine,5,15
+2025-01-01,Orthopaedics,1,8
+2025-01-01,Orthopaedics,2,10
+2025-01-01,Orthopaedics,3,16
+2025-01-01,Orthopaedics,4,17
+2025-01-01,Orthopaedics,5,17
+2025-02-01,Cardiology,1,9
+2025-02-01,Cardiology,2,15
+2025-02-01,Cardiology,3,21
+2025-02-01,Cardiology,4,20
+2025-02-01,Cardiology,5,19
+2025-02-01,General Medicine,1,16
+2025-02-01,General Medicine,2,17
+2025-02-01,General Medicine,3,20
+2025-02-01,General Medicine,4,11
+2025-02-01,General Medicine,5,11
+2025-02-01,Orthopaedics,1,15
+2025-02-01,Orthopaedics,2,17
+2025-02-01,Orthopaedics,3,9
+2025-02-01,Orthopaedics,4,9
+2025-02-01,Orthopaedics,5,13
+2025-03-01,Cardiology,1,16
+2025-03-01,Cardiology,2,9
+2025-03-01,Cardiology,3,20
+2025-03-01,Cardiology,4,11
+2025-03-01,Cardiology,5,17
+2025-03-01,General Medicine,1,14
+2025-03-01,General Medicine,2,15
+2025-03-01,General Medicine,3,8
+2025-03-01,General Medicine,4,17
+2025-03-01,General Medicine,5,13
+2025-03-01,Orthopaedics,1,14
+2025-03-01,Orthopaedics,2,13
+2025-03-01,Orthopaedics,3,19
+2025-03-01,Orthopaedics,4,16
+2025-03-01,Orthopaedics,5,17
+2025-04-01,Cardiology,1,18
+2025-04-01,Cardiology,2,16
+2025-04-01,Cardiology,3,14
+2025-04-01,Cardiology,4,12
+2025-04-01,Cardiology,5,21
+2025-04-01,General Medicine,1,17
+2025-04-01,General Medicine,2,15
+2025-04-01,General Medicine,3,11
+2025-04-01,General Medicine,4,9
+2025-04-01,General Medicine,5,20
+2025-04-01,Orthopaedics,1,10
+2025-04-01,Orthopaedics,2,12
+2025-04-01,Orthopaedics,3,11
+2025-04-01,Orthopaedics,4,12
+2025-04-01,Orthopaedics,5,12
+2025-05-01,Cardiology,1,16
+2025-05-01,Cardiology,2,9
+2025-05-01,Cardiology,3,14
+2025-05-01,Cardiology,4,10
+2025-05-01,Cardiology,5,13
+2025-05-01,General Medicine,1,8
+2025-05-01,General Medicine,2,9
+2025-05-01,General Medicine,3,10
+2025-05-01,General Medicine,4,12
+2025-05-01,General Medicine,5,15
+2025-05-01,Orthopaedics,1,16
+2025-05-01,Orthopaedics,2,16
+2025-05-01,Orthopaedics,3,17
+2025-05-01,Orthopaedics,4,15
+2025-05-01,Orthopaedics,5,18
+2025-06-01,Cardiology,1,12
+2025-06-01,Cardiology,2,18
+2025-06-01,Cardiology,3,11
+2025-06-01,Cardiology,4,16
+2025-06-01,Cardiology,5,12
+2025-06-01,General Medicine,1,14
+2025-06-01,General Medicine,2,12
+2025-06-01,General Medicine,3,17
+2025-06-01,General Medicine,4,20
+2025-06-01,General Medicine,5,16
+2025-06-01,Orthopaedics,1,14
+2025-06-01,Orthopaedics,2,14
+2025-06-01,Orthopaedics,3,15
+2025-06-01,Orthopaedics,4,21
+2025-06-01,Orthopaedics,5,13
+2025-07-01,Cardiology,1,12
+2025-07-01,Cardiology,2,12
+2025-07-01,Cardiology,3,16
+2025-07-01,Cardiology,4,12
+2025-07-01,Cardiology,5,13
+2025-07-01,General Medicine,1,14
+2025-07-01,General Medicine,2,17
+2025-07-01,General Medicine,3,15
+2025-07-01,General Medicine,4,14
+2025-07-01,General Medicine,5,23
+2025-07-01,Orthopaedics,1,9
+2025-07-01,Orthopaedics,2,15
+2025-07-01,Orthopaedics,3,20
+2025-07-01,Orthopaedics,4,15
+2025-07-01,Orthopaedics,5,14
+2025-08-01,Cardiology,1,19
+2025-08-01,Cardiology,2,13
+2025-08-01,Cardiology,3,10
+2025-08-01,Cardiology,4,17
+2025-08-01,Cardiology,5,17
+2025-08-01,General Medicine,1,9
+2025-08-01,General Medicine,2,15
+2025-08-01,General Medicine,3,16
+2025-08-01,General Medicine,4,17
+2025-08-01,General Medicine,5,9
+2025-08-01,Orthopaedics,1,14
+2025-08-01,Orthopaedics,2,12
+2025-08-01,Orthopaedics,3,10
+2025-08-01,Orthopaedics,4,13
+2025-08-01,Orthopaedics,5,20
+2025-09-01,Cardiology,1,9
+2025-09-01,Cardiology,2,17
+2025-09-01,Cardiology,3,16
+2025-09-01,Cardiology,4,17
+2025-09-01,Cardiology,5,11
+2025-09-01,General Medicine,1,12
+2025-09-01,General Medicine,2,13
+2025-09-01,General Medicine,3,15
+2025-09-01,General Medicine,4,13
+2025-09-01,General Medicine,5,15
+2025-09-01,Orthopaedics,1,16
+2025-09-01,Orthopaedics,2,16
+2025-09-01,Orthopaedics,3,13
+2025-09-01,Orthopaedics,4,12
+2025-09-01,Orthopaedics,5,8
+2025-10-01,Cardiology,1,20
+2025-10-01,Cardiology,2,20
+2025-10-01,Cardiology,3,25
+2025-10-01,Cardiology,4,12
+2025-10-01,Cardiology,5,18
+2025-10-01,General Medicine,1,14
+2025-10-01,General Medicine,2,16
+2025-10-01,General Medicine,3,12
+2025-10-01,General Medicine,4,11
+2025-10-01,General Medicine,5,19
+2025-10-01,Orthopaedics,1,16
+2025-10-01,Orthopaedics,2,17
+2025-10-01,Orthopaedics,3,19
+2025-10-01,Orthopaedics,4,16
+2025-10-01,Orthopaedics,5,17
+2025-11-01,Cardiology,1,16
+2025-11-01,Cardiology,2,16
+2025-11-01,Cardiology,3,16
+2025-11-01,Cardiology,4,9
+2025-11-01,Cardiology,5,17
+2025-11-01,General Medicine,1,11
+2025-11-01,General Medicine,2,15
+2025-11-01,General Medicine,3,6
+2025-11-01,General Medicine,4,14
+2025-11-01,General Medicine,5,14
+2025-11-01,Orthopaedics,1,19
+2025-11-01,Orthopaedics,2,5
+2025-11-01,Orthopaedics,3,17
+2025-11-01,Orthopaedics,4,18
+2025-11-01,Orthopaedics,5,13
+2025-12-01,Cardiology,1,15
+2025-12-01,Cardiology,2,11
+2025-12-01,Cardiology,3,5
+2025-12-01,Cardiology,4,12
+2025-12-01,Cardiology,5,8
+2025-12-01,General Medicine,1,12
+2025-12-01,General Medicine,2,11
+2025-12-01,General Medicine,3,13
+2025-12-01,General Medicine,4,16
+2025-12-01,General Medicine,5,13
+2025-12-01,Orthopaedics,1,12
+2025-12-01,Orthopaedics,2,13
+2025-12-01,Orthopaedics,3,23
+2025-12-01,Orthopaedics,4,15
+2025-12-01,Orthopaedics,5,20
+2026-01-01,Cardiology,1,14
+2026-01-01,Cardiology,2,15
+2026-01-01,Cardiology,3,10
+2026-01-01,Cardiology,4,7
+2026-01-01,Cardiology,5,12
+2026-01-01,General Medicine,1,9
+2026-01-01,General Medicine,2,13
+2026-01-01,General Medicine,3,12
+2026-01-01,General Medicine,4,23
+2026-01-01,General Medicine,5,15
+2026-01-01,Orthopaedics,1,14
+2026-01-01,Orthopaedics,2,10
+2026-01-01,Orthopaedics,3,10
+2026-01-01,Orthopaedics,4,18
+2026-01-01,Orthopaedics,5,10
+2026-02-01,Cardiology,1,19
+2026-02-01,Cardiology,2,17
+2026-02-01,Cardiology,3,17
+2026-02-01,Cardiology,4,15
+2026-02-01,Cardiology,5,13
+2026-02-01,General Medicine,1,16
+2026-02-01,General Medicine,2,9
+2026-02-01,General Medicine,3,12
+2026-02-01,General Medicine,4,19
+2026-02-01,General Medicine,5,10
+2026-02-01,Orthopaedics,1,22
+2026-02-01,Orthopaedics,2,15
+2026-02-01,Orthopaedics,3,19
+2026-02-01,Orthopaedics,4,8
+2026-02-01,Orthopaedics,5,10
+2026-03-01,Cardiology,1,12
+2026-03-01,Cardiology,2,13
+2026-03-01,Cardiology,3,17
+2026-03-01,Cardiology,4,10
+2026-03-01,Cardiology,5,17
+2026-03-01,General Medicine,1,12
+2026-03-01,General Medicine,2,15
+2026-03-01,General Medicine,3,12
+2026-03-01,General Medicine,4,8
+2026-03-01,General Medicine,5,18
+2026-03-01,Orthopaedics,1,16
+2026-03-01,Orthopaedics,2,15
+2026-03-01,Orthopaedics,3,13
+2026-03-01,Orthopaedics,4,15
+2026-03-01,Orthopaedics,5,10
+2026-04-01,Cardiology,1,9
+2026-04-01,Cardiology,2,13
+2026-04-01,Cardiology,3,17
+2026-04-01,Cardiology,4,15
+2026-04-01,Cardiology,5,13
+2026-04-01,General Medicine,1,11
+2026-04-01,General Medicine,2,6
+2026-04-01,General Medicine,3,10
+2026-04-01,General Medicine,4,14
+2026-04-01,General Medicine,5,14
+2026-04-01,Orthopaedics,1,9
+2026-04-01,Orthopaedics,2,15
+2026-04-01,Orthopaedics,3,14
+2026-04-01,Orthopaedics,4,11
+2026-04-01,Orthopaedics,5,13
+2026-05-01,Cardiology,1,17
+2026-05-01,Cardiology,2,13
+2026-05-01,Cardiology,3,10
+2026-05-01,Cardiology,4,20
+2026-05-01,Cardiology,5,14
+2026-05-01,General Medicine,1,19
+2026-05-01,General Medicine,2,16
+2026-05-01,General Medicine,3,7
+2026-05-01,General Medicine,4,8
+2026-05-01,General Medicine,5,9
+2026-05-01,Orthopaedics,1,20
+2026-05-01,Orthopaedics,2,12
+2026-05-01,Orthopaedics,3,12
+2026-05-01,Orthopaedics,4,11
+2026-05-01,Orthopaedics,5,19
+2026-06-01,Cardiology,1,15
+2026-06-01,Cardiology,2,10
+2026-06-01,Cardiology,3,13
+2026-06-01,Cardiology,4,8
+2026-06-01,Cardiology,5,11
+2026-06-01,General Medicine,1,12
+2026-06-01,General Medicine,2,23
+2026-06-01,General Medicine,3,18
+2026-06-01,General Medicine,4,11
+2026-06-01,General Medicine,5,11
+2026-06-01,Orthopaedics,1,17
+2026-06-01,Orthopaedics,2,17
+2026-06-01,Orthopaedics,3,6
+2026-06-01,Orthopaedics,4,12
+2026-06-01,Orthopaedics,5,15
+2026-07-01,Cardiology,1,15
+2026-07-01,Cardiology,2,15
+2026-07-01,Cardiology,3,10
+2026-07-01,Cardiology,4,15
+2026-07-01,Cardiology,5,13
+2026-07-01,General Medicine,1,14
+2026-07-01,General Medicine,2,18
+2026-07-01,General Medicine,3,15
+2026-07-01,General Medicine,4,14
+2026-07-01,General Medicine,5,14
+2026-07-01,Orthopaedics,1,15
+2026-07-01,Orthopaedics,2,15
+2026-07-01,Orthopaedics,3,18
+2026-07-01,Orthopaedics,4,15
+2026-07-01,Orthopaedics,5,17
+2026-08-01,Cardiology,1,12
+2026-08-01,Cardiology,2,14
+2026-08-01,Cardiology,3,16
+2026-08-01,Cardiology,4,13
+2026-08-01,Cardiology,5,11
+2026-08-01,General Medicine,1,13
+2026-08-01,General Medicine,2,13
+2026-08-01,General Medicine,3,14
+2026-08-01,General Medicine,4,6
+2026-08-01,General Medicine,5,18
+2026-08-01,Orthopaedics,1,16
+2026-08-01,Orthopaedics,2,12
+2026-08-01,Orthopaedics,3,19
+2026-08-01,Orthopaedics,4,11
+2026-08-01,Orthopaedics,5,16
+2026-09-01,Cardiology,1,9
+2026-09-01,Cardiology,2,9
+2026-09-01,Cardiology,3,17
+2026-09-01,Cardiology,4,14
+2026-09-01,Cardiology,5,16
+2026-09-01,General Medicine,1,12
+2026-09-01,General Medicine,2,14
+2026-09-01,General Medicine,3,14
+2026-09-01,General Medicine,4,14
+2026-09-01,General Medicine,5,7
+2026-09-01,Orthopaedics,1,20
+2026-09-01,Orthopaedics,2,14
+2026-09-01,Orthopaedics,3,16
+2026-09-01,Orthopaedics,4,13
+2026-09-01,Orthopaedics,5,10
+2026-10-01,Cardiology,1,13
+2026-10-01,Cardiology,2,10
+2026-10-01,Cardiology,3,8
+2026-10-01,Cardiology,4,17
+2026-10-01,Cardiology,5,10
+2026-10-01,General Medicine,1,6
+2026-10-01,General Medicine,2,13
+2026-10-01,General Medicine,3,14
+2026-10-01,General Medicine,4,18
+2026-10-01,General Medicine,5,18
+2026-10-01,Orthopaedics,1,10
+2026-10-01,Orthopaedics,2,10
+2026-10-01,Orthopaedics,3,16
+2026-10-01,Orthopaedics,4,15
+2026-10-01,Orthopaedics,5,13
+2026-11-01,Cardiology,1,9
+2026-11-01,Cardiology,2,16
+2026-11-01,Cardiology,3,16
+2026-11-01,Cardiology,4,7
+2026-11-01,Cardiology,5,13
+2026-11-01,General Medicine,1,10
+2026-11-01,General Medicine,2,17
+2026-11-01,General Medicine,3,16
+2026-11-01,General Medicine,4,13
+2026-11-01,General Medicine,5,16
+2026-11-01,Orthopaedics,1,22
+2026-11-01,Orthopaedics,2,18
+2026-11-01,Orthopaedics,3,17
+2026-11-01,Orthopaedics,4,11
+2026-11-01,Orthopaedics,5,16
+2026-12-01,Cardiology,1,16
+2026-12-01,Cardiology,2,14
+2026-12-01,Cardiology,3,13
+2026-12-01,Cardiology,4,10
+2026-12-01,Cardiology,5,13
+2026-12-01,General Medicine,1,16
+2026-12-01,General Medicine,2,16
+2026-12-01,General Medicine,3,14
+2026-12-01,General Medicine,4,13
+2026-12-01,General Medicine,5,14
+2026-12-01,Orthopaedics,1,15
+2026-12-01,Orthopaedics,2,12
+2026-12-01,Orthopaedics,3,9
+2026-12-01,Orthopaedics,4,15
+2026-12-01,Orthopaedics,5,13

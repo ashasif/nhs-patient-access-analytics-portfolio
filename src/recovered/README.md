@@ -1,0 +1,3 @@
+# Recovered implementation examples
+
+The two VBA modules and three Power Query adapters are historical source exports recovered from the Phase 7A2 source review. They are included for code inspection, not as a complete importable workbook. UserForms, FRX resources, the original workbook and connection configuration are not distributed here. The Power Query adapters expect a configured `Phase3Root` and approved CSVs. They are not the browser dashboard implementation. Full VBA batch integration and original adapter acceptance remain open. The SQL extension is the historical qualified A5 template: it requires the existing `p7_extension_base` tables and materialised CSV placeholders. It is a code example, not a standalone installer.

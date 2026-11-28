@@ -1,0 +1,28 @@
+id,requirement,disposition,evidence_or_gap,next_action,accepted_scope_disposition
+R01,Master specification recovery,PARTIAL,Master plan recovered; exact historical raw identity not established,Retain recovered baseline and owner-approved narrowed scope,DEFERRED_ORIGINAL_GAP
+R02,VBA operational forms and validation,PASS_TESTED_SCOPE,Phase 2D and Phase 6 ten negative tests,Preserve workbook and evidence,RETAIN_TESTED_SCOPE
+R03,VBA controlled batch import export backup and application state,OPEN,External SQLite companion qualified; not original VBA implementation,Implement VBA interface or explicitly approve alternative,DEFERRED_ORIGINAL_GAP
+R04,Power Query source-specific ingestion and exceptions,PARTIAL,16 historical refreshes plus six actual Excel fixture cases,Verify original adapters folder ingestion and exception routing,DEFERRED_ORIGINAL_GAP
+R05,Original PostgreSQL loader,PASS_TESTED_SCOPE,A4 six tables and 87535 records reconciled; original replay rejected unchanged,Retain original non-idempotent limitation,RETAIN_TESTED_SCOPE
+R06,Snapshot successor replay and rollback,PASS_TESTED_SCOPE,A4 identical replay and changed snapshot rejection,Retain snapshot limitation,RETAIN_TESTED_SCOPE
+R07,Incremental loader and complete warehouse schemas,OPEN,No incremental merge or complete raw staging validation analytics reporting ops contract verified,Implement or formally approve scope change,DEFERRED_ORIGINAL_GAP
+R08,Row-level warehouse exceptions and snapshots,PARTIAL,A4 test rejection and A6 batch raw exceptions; full warehouse exception pipeline absent,Implement or explicitly approve alternative,DEFERRED_ORIGINAL_GAP
+R09,Synthetic scale,PASS_TESTED_SCOPE,A4 40000 appointments 2000 complaints 5000 feedback 24 months,Keep future periods fictional,RETAIN_TESTED_SCOPE
+R10,Capacity and overdue complaint definitions,PASS_TESTED_SCOPE,A5 and A7 verified simulated metrics,Owner approve fictional assumptions,RETAIN_TESTED_SCOPE
+R11,Complaint categories and rating distributions,PASS_TESTED_SCOPE,A4 A5 A7 verified new outputs,Retain independent SQL comparison,RETAIN_TESTED_SCOPE
+R12,Dashboard model regression,PASS_TESTED_SCOPE,A7 98 checks zero failures,Recheck only affected model changes,RETAIN_TESTED_SCOPE
+R13,Seventh page rendering and filter interaction,PASS_OPERATOR_ATTESTED,"A9 full refresh, four cards and combined filter attested; independent reproduction open",Capture reviewed screenshots,RETAIN_TESTED_SCOPE
+R14,RTT historical source identity and national reconciliation,OPEN,Historical publisher candidate hashes differ; reported-provider candidate not England estimate,Recover matching file and reconcile or exclude unapproved data,DEFERRED_ORIGINAL_GAP
+R15,RTT specialty and wait bands,OPEN,Not implemented or independently verified,Implement from approved source or approve narrowed scope,DEFERRED_ORIGINAL_GAP
+R16,FFT provider coverage and response distributions,OPEN,Two national candidate records only,Implement supported scope or approve narrowed scope,DEFERRED_ORIGINAL_GAP
+R17,Executive top changes and trends,PARTIAL,Existing overview but full original requirement not verified,Complete or explicitly defer,DEFERRED_ORIGINAL_GAP
+R18,Live operational audit and QA indicators,OPEN,RC2 frozen audit snapshot only,Integrate live audit or approve snapshot limitation,DEFERRED_ORIGINAL_GAP
+R19,Marked date table accessibility navigation,PARTIAL,Model and page navigation present; full review open,Review visual usability and date semantics,DEFERRED_ORIGINAL_GAP
+R20,Manual versus automated workflow benchmark,OPEN,Manual benchmark incomplete; retry skipped; automated SQL timings retained,No time-saving claim; full workflow benchmark open,DEFERRED_ORIGINAL_GAP
+R21,Security and privacy,PARTIAL,Isolated restricted reader verified; release scan preliminary,Review release allowlist dependency vulnerabilities ACLs and macro safety,DEFERRED_ORIGINAL_GAP
+R22,Public data licensing and provenance,OPEN,General publisher terms reviewed; file-specific approval missing,Exclude unapproved files or obtain approval,DEFERRED_ORIGINAL_GAP
+R23,Monthly management report and PDF,OPEN,Recurring operational reporting procedure unverified,Implement or approve alternative dashboard demonstration,DEFERRED_ORIGINAL_GAP
+R24,Portable project materialisation,PARTIAL,Phase 7C clean extraction on original laptop passed; fresh-machine and Git clone reproduction remain open; independent Linux Python checks passed on uploaded archive; full pipeline not reproduced,Reproduce in a separate environment or explicitly defer for portfolio scope,DEFERRED_ORIGINAL_GAP
+R25,Portfolio README architecture screenshots setup demo,PARTIAL,"README, architecture, setup, demo, one actual screenshot and six browser functional checks passed; full screenshot set and public PBIP open",Retain accepted browser demonstration; public PBIP and full screenshot collection deferred,DEFERRED_ORIGINAL_GAP
+R26,Formal acceptance and publication,OPEN,Owner accepted narrowed scope and deferred gaps on 2026-11-28; publication remains separately controlled,Verify corrected release and obtain explicit publication approval,SCOPE_APPROVED_PUBLICATION_PENDING
+R27,Changed-data end-to-end Power BI refresh,OPEN,15-row test replay not integrated into dashboard,Verify changed data integration or approve snapshot scope,DEFERRED_ORIGINAL_GAP

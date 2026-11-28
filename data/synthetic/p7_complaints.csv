@@ -1,0 +1,289 @@
+reporting_month,department,category,complaints,open_as_of,overdue_as_of
+2025-01-01,Cardiology,Access and scheduling,9,2,2
+2025-01-01,Cardiology,Communication,6,2,2
+2025-01-01,Cardiology,Facilities,6,4,4
+2025-01-01,Cardiology,Other,2,1,1
+2025-01-01,General Medicine,Access and scheduling,6,2,2
+2025-01-01,General Medicine,Communication,11,3,3
+2025-01-01,General Medicine,Facilities,3,1,1
+2025-01-01,General Medicine,Other,5,4,4
+2025-01-01,Orthopaedics,Access and scheduling,6,4,4
+2025-01-01,Orthopaedics,Communication,9,3,3
+2025-01-01,Orthopaedics,Facilities,3,1,1
+2025-01-01,Orthopaedics,Other,8,4,4
+2025-02-01,Cardiology,Access and scheduling,8,2,2
+2025-02-01,Cardiology,Communication,6,4,4
+2025-02-01,Cardiology,Facilities,5,2,2
+2025-02-01,Cardiology,Other,12,6,6
+2025-02-01,General Medicine,Access and scheduling,8,5,5
+2025-02-01,General Medicine,Communication,8,3,3
+2025-02-01,General Medicine,Facilities,13,4,4
+2025-02-01,General Medicine,Other,7,3,3
+2025-02-01,Orthopaedics,Access and scheduling,10,2,2
+2025-02-01,Orthopaedics,Communication,10,1,1
+2025-02-01,Orthopaedics,Facilities,9,2,2
+2025-02-01,Orthopaedics,Other,8,1,1
+2025-03-01,Cardiology,Access and scheduling,11,2,2
+2025-03-01,Cardiology,Communication,5,0,0
+2025-03-01,Cardiology,Facilities,7,4,4
+2025-03-01,Cardiology,Other,8,3,3
+2025-03-01,General Medicine,Access and scheduling,8,4,4
+2025-03-01,General Medicine,Communication,4,1,1
+2025-03-01,General Medicine,Facilities,6,1,1
+2025-03-01,General Medicine,Other,2,1,1
+2025-03-01,Orthopaedics,Access and scheduling,13,4,4
+2025-03-01,Orthopaedics,Communication,9,5,5
+2025-03-01,Orthopaedics,Facilities,10,6,6
+2025-03-01,Orthopaedics,Other,3,0,0
+2025-04-01,Cardiology,Access and scheduling,7,3,3
+2025-04-01,Cardiology,Communication,9,1,1
+2025-04-01,Cardiology,Facilities,6,2,2
+2025-04-01,Cardiology,Other,2,2,2
+2025-04-01,General Medicine,Access and scheduling,8,3,3
+2025-04-01,General Medicine,Communication,10,3,3
+2025-04-01,General Medicine,Facilities,3,2,2
+2025-04-01,General Medicine,Other,9,4,4
+2025-04-01,Orthopaedics,Access and scheduling,11,3,3
+2025-04-01,Orthopaedics,Communication,4,1,1
+2025-04-01,Orthopaedics,Facilities,3,0,0
+2025-04-01,Orthopaedics,Other,5,1,1
+2025-05-01,Cardiology,Access and scheduling,7,3,3
+2025-05-01,Cardiology,Communication,9,1,1
+2025-05-01,Cardiology,Facilities,8,2,2
+2025-05-01,Cardiology,Other,7,2,2
+2025-05-01,General Medicine,Access and scheduling,9,4,4
+2025-05-01,General Medicine,Communication,2,0,0
+2025-05-01,General Medicine,Facilities,2,1,1
+2025-05-01,General Medicine,Other,7,1,1
+2025-05-01,Orthopaedics,Access and scheduling,5,2,2
+2025-05-01,Orthopaedics,Communication,9,6,6
+2025-05-01,Orthopaedics,Facilities,4,0,0
+2025-05-01,Orthopaedics,Other,5,2,2
+2025-06-01,Cardiology,Access and scheduling,2,0,0
+2025-06-01,Cardiology,Communication,2,1,1
+2025-06-01,Cardiology,Facilities,4,3,3
+2025-06-01,Cardiology,Other,5,0,0
+2025-06-01,General Medicine,Access and scheduling,8,3,3
+2025-06-01,General Medicine,Communication,5,0,0
+2025-06-01,General Medicine,Facilities,7,5,5
+2025-06-01,General Medicine,Other,5,4,4
+2025-06-01,Orthopaedics,Access and scheduling,5,5,5
+2025-06-01,Orthopaedics,Communication,7,3,3
+2025-06-01,Orthopaedics,Facilities,5,2,2
+2025-06-01,Orthopaedics,Other,9,3,3
+2025-07-01,Cardiology,Access and scheduling,6,4,4
+2025-07-01,Cardiology,Communication,9,5,5
+2025-07-01,Cardiology,Facilities,5,2,2
+2025-07-01,Cardiology,Other,8,2,2
+2025-07-01,General Medicine,Access and scheduling,8,1,1
+2025-07-01,General Medicine,Communication,11,4,4
+2025-07-01,General Medicine,Facilities,7,1,1
+2025-07-01,General Medicine,Other,8,4,4
+2025-07-01,Orthopaedics,Access and scheduling,4,0,0
+2025-07-01,Orthopaedics,Communication,9,2,2
+2025-07-01,Orthopaedics,Facilities,7,1,1
+2025-07-01,Orthopaedics,Other,11,5,5
+2025-08-01,Cardiology,Access and scheduling,7,4,4
+2025-08-01,Cardiology,Communication,9,5,5
+2025-08-01,Cardiology,Facilities,5,0,0
+2025-08-01,Cardiology,Other,10,4,4
+2025-08-01,General Medicine,Access and scheduling,5,2,2
+2025-08-01,General Medicine,Communication,4,2,2
+2025-08-01,General Medicine,Facilities,5,1,1
+2025-08-01,General Medicine,Other,8,3,3
+2025-08-01,Orthopaedics,Access and scheduling,5,1,1
+2025-08-01,Orthopaedics,Communication,5,2,2
+2025-08-01,Orthopaedics,Facilities,5,1,1
+2025-08-01,Orthopaedics,Other,5,0,0
+2025-09-01,Cardiology,Access and scheduling,7,1,1
+2025-09-01,Cardiology,Communication,4,3,3
+2025-09-01,Cardiology,Facilities,8,3,3
+2025-09-01,Cardiology,Other,6,2,2
+2025-09-01,General Medicine,Access and scheduling,6,1,1
+2025-09-01,General Medicine,Communication,5,1,1
+2025-09-01,General Medicine,Facilities,6,0,0
+2025-09-01,General Medicine,Other,5,2,2
+2025-09-01,Orthopaedics,Access and scheduling,8,3,3
+2025-09-01,Orthopaedics,Communication,10,1,1
+2025-09-01,Orthopaedics,Facilities,13,3,3
+2025-09-01,Orthopaedics,Other,12,7,7
+2025-10-01,Cardiology,Access and scheduling,9,2,2
+2025-10-01,Cardiology,Communication,3,0,0
+2025-10-01,Cardiology,Facilities,14,5,5
+2025-10-01,Cardiology,Other,8,1,1
+2025-10-01,General Medicine,Access and scheduling,7,3,3
+2025-10-01,General Medicine,Communication,7,2,2
+2025-10-01,General Medicine,Facilities,9,4,4
+2025-10-01,General Medicine,Other,6,2,2
+2025-10-01,Orthopaedics,Access and scheduling,5,1,1
+2025-10-01,Orthopaedics,Communication,12,4,4
+2025-10-01,Orthopaedics,Facilities,7,4,4
+2025-10-01,Orthopaedics,Other,9,3,3
+2025-11-01,Cardiology,Access and scheduling,7,4,4
+2025-11-01,Cardiology,Communication,6,4,4
+2025-11-01,Cardiology,Facilities,8,5,5
+2025-11-01,Cardiology,Other,8,2,2
+2025-11-01,General Medicine,Access and scheduling,4,2,2
+2025-11-01,General Medicine,Communication,5,2,2
+2025-11-01,General Medicine,Facilities,9,1,1
+2025-11-01,General Medicine,Other,5,3,3
+2025-11-01,Orthopaedics,Access and scheduling,5,2,2
+2025-11-01,Orthopaedics,Communication,8,1,1
+2025-11-01,Orthopaedics,Facilities,3,1,1
+2025-11-01,Orthopaedics,Other,5,2,2
+2025-12-01,Cardiology,Access and scheduling,1,0,0
+2025-12-01,Cardiology,Communication,6,0,0
+2025-12-01,Cardiology,Facilities,5,1,1
+2025-12-01,Cardiology,Other,6,2,2
+2025-12-01,General Medicine,Access and scheduling,9,3,3
+2025-12-01,General Medicine,Communication,4,1,1
+2025-12-01,General Medicine,Facilities,9,3,3
+2025-12-01,General Medicine,Other,5,1,1
+2025-12-01,Orthopaedics,Access and scheduling,6,1,1
+2025-12-01,Orthopaedics,Communication,8,2,2
+2025-12-01,Orthopaedics,Facilities,5,2,2
+2025-12-01,Orthopaedics,Other,6,1,1
+2026-01-01,Cardiology,Access and scheduling,13,8,8
+2026-01-01,Cardiology,Communication,9,2,2
+2026-01-01,Cardiology,Facilities,11,2,2
+2026-01-01,Cardiology,Other,10,4,4
+2026-01-01,General Medicine,Access and scheduling,6,1,1
+2026-01-01,General Medicine,Communication,9,3,3
+2026-01-01,General Medicine,Facilities,9,2,2
+2026-01-01,General Medicine,Other,6,1,1
+2026-01-01,Orthopaedics,Access and scheduling,9,2,2
+2026-01-01,Orthopaedics,Communication,10,3,3
+2026-01-01,Orthopaedics,Facilities,3,0,0
+2026-01-01,Orthopaedics,Other,11,6,6
+2026-02-01,Cardiology,Access and scheduling,3,0,0
+2026-02-01,Cardiology,Communication,6,2,2
+2026-02-01,Cardiology,Facilities,6,5,5
+2026-02-01,Cardiology,Other,8,3,3
+2026-02-01,General Medicine,Access and scheduling,8,2,2
+2026-02-01,General Medicine,Communication,7,1,1
+2026-02-01,General Medicine,Facilities,10,1,1
+2026-02-01,General Medicine,Other,5,1,1
+2026-02-01,Orthopaedics,Access and scheduling,11,3,3
+2026-02-01,Orthopaedics,Communication,6,3,3
+2026-02-01,Orthopaedics,Facilities,10,1,1
+2026-02-01,Orthopaedics,Other,7,0,0
+2026-03-01,Cardiology,Access and scheduling,12,2,2
+2026-03-01,Cardiology,Communication,6,5,5
+2026-03-01,Cardiology,Facilities,4,0,0
+2026-03-01,Cardiology,Other,6,1,1
+2026-03-01,General Medicine,Access and scheduling,3,1,1
+2026-03-01,General Medicine,Communication,6,2,2
+2026-03-01,General Medicine,Facilities,8,3,3
+2026-03-01,General Medicine,Other,4,2,2
+2026-03-01,Orthopaedics,Access and scheduling,8,2,2
+2026-03-01,Orthopaedics,Communication,10,1,1
+2026-03-01,Orthopaedics,Facilities,7,3,3
+2026-03-01,Orthopaedics,Other,5,1,1
+2026-04-01,Cardiology,Access and scheduling,15,4,4
+2026-04-01,Cardiology,Communication,9,1,1
+2026-04-01,Cardiology,Facilities,6,1,1
+2026-04-01,Cardiology,Other,6,1,1
+2026-04-01,General Medicine,Access and scheduling,6,3,3
+2026-04-01,General Medicine,Communication,13,5,5
+2026-04-01,General Medicine,Facilities,4,1,1
+2026-04-01,General Medicine,Other,4,1,1
+2026-04-01,Orthopaedics,Access and scheduling,10,2,2
+2026-04-01,Orthopaedics,Communication,9,2,2
+2026-04-01,Orthopaedics,Facilities,8,3,3
+2026-04-01,Orthopaedics,Other,4,0,0
+2026-05-01,Cardiology,Access and scheduling,9,4,4
+2026-05-01,Cardiology,Communication,4,1,1
+2026-05-01,Cardiology,Facilities,6,3,3
+2026-05-01,Cardiology,Other,5,2,2
+2026-05-01,General Medicine,Access and scheduling,2,1,1
+2026-05-01,General Medicine,Communication,8,4,4
+2026-05-01,General Medicine,Facilities,10,2,2
+2026-05-01,General Medicine,Other,6,2,2
+2026-05-01,Orthopaedics,Access and scheduling,7,3,3
+2026-05-01,Orthopaedics,Communication,2,1,1
+2026-05-01,Orthopaedics,Facilities,8,3,3
+2026-05-01,Orthopaedics,Other,7,5,5
+2026-06-01,Cardiology,Access and scheduling,5,3,3
+2026-06-01,Cardiology,Communication,6,3,3
+2026-06-01,Cardiology,Facilities,12,3,3
+2026-06-01,Cardiology,Other,5,3,3
+2026-06-01,General Medicine,Access and scheduling,6,4,4
+2026-06-01,General Medicine,Communication,7,2,2
+2026-06-01,General Medicine,Facilities,7,3,3
+2026-06-01,General Medicine,Other,11,4,4
+2026-06-01,Orthopaedics,Access and scheduling,10,5,5
+2026-06-01,Orthopaedics,Communication,9,4,4
+2026-06-01,Orthopaedics,Facilities,7,3,3
+2026-06-01,Orthopaedics,Other,15,6,6
+2026-07-01,Cardiology,Access and scheduling,10,7,7
+2026-07-01,Cardiology,Communication,5,2,2
+2026-07-01,Cardiology,Facilities,8,3,3
+2026-07-01,Cardiology,Other,8,2,2
+2026-07-01,General Medicine,Access and scheduling,2,0,0
+2026-07-01,General Medicine,Communication,9,4,4
+2026-07-01,General Medicine,Facilities,6,3,3
+2026-07-01,General Medicine,Other,7,1,1
+2026-07-01,Orthopaedics,Access and scheduling,13,6,6
+2026-07-01,Orthopaedics,Communication,8,3,3
+2026-07-01,Orthopaedics,Facilities,7,0,0
+2026-07-01,Orthopaedics,Other,5,4,4
+2026-08-01,Cardiology,Access and scheduling,5,1,1
+2026-08-01,Cardiology,Communication,4,1,1
+2026-08-01,Cardiology,Facilities,6,2,2
+2026-08-01,Cardiology,Other,3,1,1
+2026-08-01,General Medicine,Access and scheduling,5,3,3
+2026-08-01,General Medicine,Communication,9,4,4
+2026-08-01,General Medicine,Facilities,10,1,1
+2026-08-01,General Medicine,Other,4,1,1
+2026-08-01,Orthopaedics,Access and scheduling,3,1,1
+2026-08-01,Orthopaedics,Communication,4,3,3
+2026-08-01,Orthopaedics,Facilities,9,2,2
+2026-08-01,Orthopaedics,Other,3,1,1
+2026-09-01,Cardiology,Access and scheduling,10,3,3
+2026-09-01,Cardiology,Communication,7,4,4
+2026-09-01,Cardiology,Facilities,5,2,2
+2026-09-01,Cardiology,Other,2,0,0
+2026-09-01,General Medicine,Access and scheduling,9,5,5
+2026-09-01,General Medicine,Communication,10,2,2
+2026-09-01,General Medicine,Facilities,4,1,1
+2026-09-01,General Medicine,Other,4,1,1
+2026-09-01,Orthopaedics,Access and scheduling,9,3,3
+2026-09-01,Orthopaedics,Communication,6,2,2
+2026-09-01,Orthopaedics,Facilities,8,5,5
+2026-09-01,Orthopaedics,Other,6,3,3
+2026-10-01,Cardiology,Access and scheduling,7,1,1
+2026-10-01,Cardiology,Communication,6,3,3
+2026-10-01,Cardiology,Facilities,11,2,2
+2026-10-01,Cardiology,Other,10,3,3
+2026-10-01,General Medicine,Access and scheduling,11,2,2
+2026-10-01,General Medicine,Communication,8,4,4
+2026-10-01,General Medicine,Facilities,5,1,1
+2026-10-01,General Medicine,Other,4,2,2
+2026-10-01,Orthopaedics,Access and scheduling,5,2,2
+2026-10-01,Orthopaedics,Communication,5,2,2
+2026-10-01,Orthopaedics,Facilities,6,0,0
+2026-10-01,Orthopaedics,Other,11,2,2
+2026-11-01,Cardiology,Access and scheduling,3,1,1
+2026-11-01,Cardiology,Communication,4,4,4
+2026-11-01,Cardiology,Facilities,6,4,4
+2026-11-01,Cardiology,Other,3,3,3
+2026-11-01,General Medicine,Access and scheduling,7,6,6
+2026-11-01,General Medicine,Communication,6,3,3
+2026-11-01,General Medicine,Facilities,8,3,3
+2026-11-01,General Medicine,Other,6,5,5
+2026-11-01,Orthopaedics,Access and scheduling,6,2,2
+2026-11-01,Orthopaedics,Communication,4,1,1
+2026-11-01,Orthopaedics,Facilities,6,5,5
+2026-11-01,Orthopaedics,Other,9,4,4
+2026-12-01,Cardiology,Access and scheduling,11,8,0
+2026-12-01,Cardiology,Communication,8,8,0
+2026-12-01,Cardiology,Facilities,7,7,1
+2026-12-01,Cardiology,Other,7,5,3
+2026-12-01,General Medicine,Access and scheduling,7,6,0
+2026-12-01,General Medicine,Communication,9,8,0
+2026-12-01,General Medicine,Facilities,9,6,4
+2026-12-01,General Medicine,Other,5,5,1
+2026-12-01,Orthopaedics,Access and scheduling,9,9,1
+2026-12-01,Orthopaedics,Communication,7,6,0
+2026-12-01,Orthopaedics,Facilities,11,9,3
+2026-12-01,Orthopaedics,Other,6,6,1

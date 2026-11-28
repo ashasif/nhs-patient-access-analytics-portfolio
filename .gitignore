@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.abf
+.pbi/
+*.pbix
+*.xlsm
+*.zip
+.env
+PRIVATE_DO_NOT_PUBLISH/
+generated_events/
+.env.*
+*.pem
+*.key

@@ -1,0 +1,4 @@
+# Consistent text checkouts; frozen datasets must retain exact SHA-256 bytes.
+* text=auto eol=lf
+data/synthetic/** -text -eol
+*.png binary
